@@ -1,0 +1,42 @@
+[
+  {
+    "reading_id": "R001",
+    "flat_no": "A101",
+    "month": "Sep",
+    "units_kwh": 341,
+    "amount_inr": 2557.5,
+    "payment_mode": "UPI"
+  },
+  {
+    "reading_id": "R002",
+    "flat_no": "A102",
+    "month": "Sep",
+    "units_kwh": 194,
+    "amount_inr": 1455.0,
+    "payment_mode": "UPI"
+  },
+  {
+    "reading_id": "R003",
+    "flat_no": "A103",
+    "month": "Sep",
+    "units_kwh": 151,
+    "amount_inr": 1132.5,
+    "payment_mode": "Cheque"
+  },
+  {
+    "reading_id": "R004",
+    "flat_no": "A104",
+    "month": "Sep",
+    "units_kwh": 115,
+    "amount_inr": 862.5,
+    "payment_mode": "UPI"
+  },
+  {
+    "reading_id": "R005",
+    "flat_no": "A105",
+    "month": "Sep",
+    "units_kwh": 359,
+    "amount_inr": 2692.5,
+    "payment_mode": "UPI"
+  }
+]
